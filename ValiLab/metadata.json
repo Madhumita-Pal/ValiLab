@@ -1,0 +1,6 @@
+{
+  "name": "ValiLab — Model Validation & Regularization Suite",
+  "description": "An interactive neural network validation and regularization laboratory for diagnosing overfitting and comparing Dropout, L2 weight decay, and Early Stopping on real train/validation/test splits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
